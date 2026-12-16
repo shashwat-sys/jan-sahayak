@@ -1,0 +1,16 @@
+# ── Never publish organisational material ───────────────────────────────
+# This project folder also holds Janman's budgets, donor concept notes and
+# funder correspondence. Nothing of that kind belongs in a public repo, and
+# `git add .` from the wrong directory is all it takes. Blocked by type:
+*.docx
+*.xlsx
+*.pptx
+*.pdf
+*.csv
+
+# Build leftovers and editor noise
+*.tmp
+.~lock.*#
+.DS_Store
+Thumbs.db
+node_modules/

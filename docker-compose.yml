@@ -1,0 +1,14 @@
+# docker compose up  →  open http://localhost:8080 in Chrome
+#
+# IMPORTANT: use localhost, not the machine's LAN address. Chrome treats
+# http://localhost as a secure context, so the microphone and the Web Speech
+# API work. On http://192.168.x.x they are blocked and the app goes silent
+# with no error, which looks like a broken build.
+
+services:
+  jansahayak:
+    build: .
+    container_name: jansahayak
+    ports:
+      - "8080:80"
+    restart: unless-stopped
